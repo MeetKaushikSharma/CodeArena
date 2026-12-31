@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const Problem = require("../src/models/problem");
 const User = require("../src/models/user");
 
-const ADMIN_EMAIL = "Kaushik@gmail.com";
+const ADMIN_EMAIL = process.env.ADMIN_EMAIL;
 
 const problems = require('./problems_44_70.js');
 

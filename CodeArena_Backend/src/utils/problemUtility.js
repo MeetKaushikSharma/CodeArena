@@ -30,8 +30,8 @@ const judge1Submit = async (language, source_code, stdin) => {
     throw error;
   }
 };
-const judge1Poll = async (id, maxAttempts = 25) => {  // ← increase from 15 to 25
-  await waiting(2000);  // ← increase initial wait from 1000 to 2000ms
+const judge1Poll = async (id, maxAttempts = 15) => {  // ← decrease from 25 to 15
+  await waiting(1000);  // ← decrease initial wait from 2000 to 1000ms
 
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
